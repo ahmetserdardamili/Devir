@@ -1,0 +1,10 @@
+.private/
+work/
+*.p12
+*.keystore
+*.jks
+*.idsig
+*.apk
+*.exe
+*.zip
+Devir.html

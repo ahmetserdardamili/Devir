@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devir · Ney Metronomu</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<header><div class="logo"><svg viewBox="0 0 48 48" width="46" fill="none" stroke="currentColor" stroke-width="1.6"><g id="flower"></g><circle cx="24" cy="24" r="4"/></svg>Devir</div><span class="sub">NEY METRONOMU</span><div class="push"></div><button id="help">Kılavuz</button><button id="full" title="Tam ekran" aria-label="Tam ekran">⛶</button></header>
+<main>
+<section class="left">
+<div class="line"><span class="caption" id="status">HAZIR</span><span id="timer">00:00</span></div>
+<div class="dial">
+<svg viewBox="-170 -170 340 340" id="ring"></svg>
+<div class="center"><div class="caption" id="meter"></div>
+<div class="line"><button id="less" aria-label="Yavaşlat">−</button><input id="bpm" type="number" min="20" max="320" aria-label="Tempo"><button id="more" aria-label="Hızlandır">+</button></div>
+<span class="caption">BPM</span><strong id="stroke">Düm</strong></div></div>
+<div class="line"><span>20</span><input id="speed" type="range" min="20" max="320" aria-label="Tempo kaydırıcısı"><span>320</span></div>
+<div class="transport"><button id="reset" title="Başa dön" aria-label="Başa dön">↺</button><button id="play"></button><button id="tap" title="Tempoyu birkaç kez vurarak belirle">TAP</button></div>
+<div class="line volume"><label for="vol">Ses</label><input id="vol" type="range"><output id="level"></output></div>
+</section>
+<div class="right">
+<section>
+<div class="line"><label class="caption" for="usul">USÛL</label><button id="edit">Kalıbı düzenle</button></div>
+<select id="usul"></select>
+<div id="beats"></div>
+<div class="line minor"><span id="count"></span><span>— &nbsp; Uzatma</span></div>
+</section>
+<section>
+<div class="line"><span class="caption">RİTİM SAZI</span><button id="listen">▷ &nbsp; Sesi dinle</button></div>
+<div id="kits"></div>
+<div class="line"><select id="other" aria-label="Diğer sazlar"></select><button id="source">Ses kaynağı</button></div>
+</section>
+<section class="options"><label>Ön sayım<select id="pre"><option value="0">Kapalı</option><option value="1">1 devir</option><option value="2">2 devir</option></select></label>
+<label>Tempo birimi<select id="unit"><option value="0">Ölçü birimi</option><option value="4">Dörtlük</option><option value="8">Sekizlik</option></select></label>
+<label>İlk vurgu<input type="checkbox" id="accent"></label>
+<label>Ara klik<input type="checkbox" id="click"></label></section>
+</div></main>
+<footer><span>Boşluk &nbsp; Çal / Duraklat</span><span>← → &nbsp; Tempo</span><span>T &nbsp; Tempo vur</span><button id="refs">Kayıtlar ve lisanslar</button></footer>
+<dialog id="modal"><form method="dialog"><button id="close" aria-label="Kapat">×</button></form><article></article></dialog>
+<script src="sesler.js"></script>
+<script src="app.js"></script></body></html>
